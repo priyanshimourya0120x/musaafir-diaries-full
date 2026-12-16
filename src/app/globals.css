@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+:root {
+  --linen: #fafafa;
+  --ivory: #ffffff;
+  --sand: #f1f5f9;
+  --hairline: #e2e8f0;
+  --pine: #0f172a;
+  --pine-deep: #0b0f17;
+  --pine-soft: #1e293b;
+  --ink: #0f172a;
+  --ink-muted: #475569;
+  --ink-subtle: #64748b;
+  --amber: #f59e0b;
+  --amber-soft: #fbbf24;
+  --teal: #dc2626;
+  --teal-hover: #b91c1c;
+  --crimson: #dc2626;
+  --sky: #0284c7;
+  --terracotta: #dc2626;
+  --terracotta-soft: #fef2f2;
+}
+
+@theme inline {
+  --color-linen: var(--linen);
+  --color-ivory: var(--ivory);
+  --color-sand: var(--sand);
+  --color-hairline: var(--hairline);
+  --color-pine: var(--pine);
+  --color-pine-deep: var(--pine-deep);
+  --color-pine-soft: var(--pine-soft);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-subtle: var(--ink-subtle);
+  --color-amber: var(--amber);
+  --color-teal: var(--teal);
+  --color-crimson: var(--crimson);
+  --color-sky: var(--sky);
+  --color-terracotta: var(--terracotta);
+  --font-serif: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--linen);
+  color: var(--ink);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3, .font-serif-display {
+  font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.font-editorial {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+@keyframes kenburns {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.08) translate3d(-1.5%, -1%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes textRise {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-kenburns {
+  animation: kenburns 16s ease-in-out infinite;
+}
+
+.animate-text-rise {
+  animation: textRise 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
